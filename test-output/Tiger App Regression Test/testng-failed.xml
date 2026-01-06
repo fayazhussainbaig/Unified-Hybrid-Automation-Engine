@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Tiger App Regression Test]">
+  <listeners>
+    <listener class-name="commonLibraries.SchedulerImplementation"/>
+  </listeners>
+  <test thread-count="5" name="Regression TestCases(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="automationTestScripts.Organizations.CreatOrganisationTest">
+        <methods>
+          <include name="CreateOrganisation"/>
+          <include name="LaunchBroser"/>
+        </methods>
+      </class> <!-- automationTestScripts.Organizations.CreatOrganisationTest -->
+    </classes>
+  </test> <!-- Regression TestCases(failed) -->
+</suite> <!-- Failed suite [Tiger App Regression Test] -->
